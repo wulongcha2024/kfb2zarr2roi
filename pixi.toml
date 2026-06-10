@@ -1,0 +1,26 @@
+[workspace]
+name = "kfb-convert"
+version = "0.1.0"
+channels = ["conda-forge"]
+platforms = ["win-64"]
+
+[tasks]
+python-info = "python -s -c \"import sys, zarr, tifffile, numpy; print(sys.executable); print('zarr', zarr.__version__); print('tifffile', tifffile.__version__); print('numpy', numpy.__version__)\""
+crop-zarr = "python -s scripts/crop_zarr_to_npz.py"
+analyze-ihc = "python -s scripts/ihc_analysis.py"
+crop-analyze-ihc = "python -s scripts/crop_and_analyze_ihc.py"
+grid-thumbs = "python -s scripts/generate_grid_thumbnails.py"
+
+[dependencies]
+python = "3.11.*"
+numpy = "*"
+tifffile = "*"
+zarr = ">=3,<4"
+imagecodecs = "*"
+pillow = "*"
+pyvips = "*"
+libvips = "*"
+matplotlib = "*"
+pandas = "*"
+scipy = "*"
+scikit-image = "*"

@@ -1,0 +1,17 @@
+.pixi/
+
+20260610/*.kfb
+20260610/*.zarr/
+20260610/*.svs
+
+crop_outputs_2048_20260610/
+kfb_work_20260610/
+reports/
+thumbnails_grid_20260610/
+thumbnails_roi_overview_20260610/
+
+inspect_*.bin
+inspect_*.jpg
+
+__pycache__/
+*.pyc
